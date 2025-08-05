@@ -1,0 +1,36 @@
+---
+layout: default
+title: Open Source Contributions
+---
+
+# Open Source Projects & Contributions
+
+## 🧠 MLHealth Dashboard
+**Role:** Contributor  
+**Tech:** Python, Flask, MongoDB  
+**Summary:**  
+Built a metrics tracking module that analyzes ML model drift over time. Integrated with Slack and email notifications for anomaly alerts.
+
+🔗 [View on GitHub](https://github.com/example/mlhealth-dashboard)
+
+---
+
+## 🧭 RouteMaster
+**Role:** Maintainer  
+**Tech:** React, Node.js, PostgreSQL  
+**Summary:**  
+Built a full-stack web app to visualize multi-modal transportation networks. Designed RESTful APIs and a dynamic frontend using Leaflet.js and Redux.
+
+🔗 [View on GitHub](https://github.com/example/routemaster)
+
+---
+
+## 🔒 AuthBox
+**Role:** Contributor  
+**Tech:** Java, Spring Boot  
+**Summary:**  
+Enhanced OAuth2 support and implemented TOTP-based 2FA. Wrote integration tests and improved documentation for onboarding contributors.
+
+🔗 [View on GitHub](https://github.com/example/authbox)
+
+> *Want to collaborate? I'm always open to contributing to meaningful open source projects.*
